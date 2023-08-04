@@ -55,6 +55,6 @@ Initialises:
 * `sceneUniforms` are passed
 * Command Encoder is initialised
 * Compute Pipeline is dispatched with a workgroup size of `canvas.width`x`cavas.height`.
-* Render Pipeline is dispatched with canvas View as RenderTarget.
+* Render Pipeline is dispatched with canvas view as RenderTarget.
 * Command Encoder is submitted to gpu queue to be processed.
 * After the Computing and Drawing is done `DrawEndCallbackFunction` is called.
