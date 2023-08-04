@@ -24,7 +24,7 @@ A class which handles creation and handling of Bounding Hierarchy Volume.
 * Initialises empty `storage` and `meshIndices` if `MeshArray` is empty or initialise the `meshIndices` to same as mesh index on `MeshArray` and empty `storage` of size 2x(Mesh Count inside MeshArray) - 1.
 * Initialises root node and call `UpdateBounds` and `Subdivide` function.
 
-## UpdateBounds(`<number>`)
+## updateBounds(`<number>`)
 
 | Param | Description |
 |-------|-------------|
@@ -32,7 +32,7 @@ A class which handles creation and handling of Bounding Hierarchy Volume.
 
 A simple algorithm which identifies the smallest and largest corner which can contain the meshes inside them. Then update those values to the `minCorner` and `maxCorner` respectively of the node mention at the parameter.
 
-## Subdivide(`<number>`)
+## subdivide(`<number>`)
 
 | Param | Description |
 |-------|-------------|
