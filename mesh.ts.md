@@ -8,6 +8,7 @@ A class that handles mesh data.
 |-------|-------------|
 | `Float32Array` | Contains all the `VertexData`. |
 | `Material` | Material information. |
+| `number` | Triangle Count. |
 | `name` (optional) | Contains name for the mesh. |
 
 ## Init()
