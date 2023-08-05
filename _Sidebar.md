@@ -1,4 +1,4 @@
-Connect with me:
+Connect me:
 
 <a href="https://www.x.com/vikram___s"><img height="37px" src="https://github.com/VikramSGIT/MarsTracer/assets/49726816/8da8d34d-6815-44e6-ba4a-aacc9ebf0eb1"></a>
 <a href="https://www.instagram.com/uchiha_coder/"><img height="40px" src="https://github.com/VikramSGIT/MarsTracer/assets/49726816/3b4e9820-454c-4344-a00a-06bd649c93d0"></a>
